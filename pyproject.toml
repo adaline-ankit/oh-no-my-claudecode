@@ -104,7 +104,7 @@ autogen = [
 # importer reports itself unavailable gracefully until this extra is installed.
 langchain = [
   "langchain-community>=0.3",
-  "langchain-text-splitters>=0.3",
+  "langchain-text-splitters>=1.2.0",
 ]
 dev = [
   "build>=1.2.2",
