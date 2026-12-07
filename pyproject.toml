@@ -72,7 +72,7 @@ sqlitevec = [
 # inference time).  Absent by default — the hash-ngram embedder is used instead.
 # Select at runtime with ONMC_EMBEDDER=fastembed.
 fastembed = [
-  "fastembed>=0.3",
+  "fastembed>=0.9.1",
 ]
 # Optional unified multi-provider LLM backend.  Absent by default — the built-in
 # Anthropic/OpenAI/Ollama providers work without it; the `litellm` provider
