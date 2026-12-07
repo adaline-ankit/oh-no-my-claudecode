@@ -57,7 +57,7 @@ treesitter = [
 # Sigstore keyless signing for receipt attestations (H10).  Absent by
 # default — SigstoreKeylessSigner raises with an install hint when missing.
 attest = [
-  "sigstore>=4,<5",
+  "sigstore>=4.6.0,<5",
 ]
 # OTLP protobuf encoding for `onmc observe` — needed only for backends whose
 # OTLP receiver rejects JSON (e.g. Phoenix's 415). Absent by default — the
